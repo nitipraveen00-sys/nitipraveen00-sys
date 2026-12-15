@@ -1,8 +1,8 @@
 # 👋 Hi, I'm Niti Praveen
 
-### ☁️ Salesforce Solution Architect | 🤖 AI & Agentic Automation Specialist | 🟠 HubSpot Expert
+### ☁️ Salesforce Solution Architect | 🤖 Agentforce & Agentic AI Specialist | 🟠 HubSpot & Marketing Cloud Expert
 
-**Architecting intelligent CRM ecosystems. Automating business processes. Building scalable digital solutions.**
+**Designing intelligent CRM ecosystems | Engineering AI-powered experiences | Transforming business operations**
 
 With **15+ years of hands-on experience**, I help startups, SMBs, and enterprises transform complex business requirements into scalable technology solutions through Salesforce architecture, AI-powered automation, and CRM integrations.
 
@@ -10,29 +10,59 @@ My approach combines enterprise CRM expertise with emerging AI technologies to b
 
 ---
 
-## 🚀 What I Bring to the Table
+## 🌟 Areas of Expertise
 
-| ☁️ Salesforce Architecture | 🤖 AI & Agentic Automation | 🟠 HubSpot Solutions |
-|---|---|---|
-| Solution Architecture | Agentic AI & AI Agents | CRM Architecture |
-| Sales & Service Cloud | Multi-Agent Systems | Sales & Marketing Hub |
-| Marketing Cloud | RAG & MCP | Service & Operations Hub |
-| Salesforce CPQ & Revenue Cloud | OpenAI & Claude Integrations | Marketing Automation |
-| Apex & Lightning Web Components | AI Workflow Automation | Lead Scoring & Routing |
-| Flow & Process Automation | Chatbots & Voice Agents | CRM Implementation |
-| Data Cloud / Data 360 | LLM-Powered Applications | Workflows & Lifecycle Automation |
-| MuleSoft & API Integrations | AI Orchestration | Salesforce–HubSpot Integration |
+### ☁️ Salesforce Architecture & Innovation
+- Salesforce Solution Architecture & Administration
+- Sales Cloud & Service Cloud
+- **Marketing Cloud Engagement (SFMC)**
+- **Agentforce & Salesforce AI**
+- Salesforce CPQ & Revenue Cloud
+- Apex, Lightning Web Components & Visualforce
+- Salesforce Flow & Advanced Automation
+- Data Cloud / Data 360
+- MuleSoft, REST & SOAP Integrations
+- Security, Governance & Data Modeling
+
+### 🤖 Agentforce, AI & Intelligent Automation
+- Agentforce Agents & Agentic AI
+- Autonomous & Multi-Agent Systems
+- AI Agent Orchestration
+- OpenAI & Claude Integrations
+- Retrieval-Augmented Generation (RAG)
+- Model Context Protocol (MCP)
+- AI Chatbots & Voice Agents
+- LLM-Powered Applications
+- Intelligent Workflow Automation
+
+### 🟠 HubSpot & Marketing Technology
+- HubSpot CRM Architecture
+- Sales, Marketing & Service Hub
+- Operations & CMS Hub
+- Marketing Automation & Campaign Management
+- Lead Scoring, Segmentation & Routing
+- Custom Objects & Properties
+- Workflow & Lifecycle Automation
+- Salesforce–HubSpot Integration
+- Marketing Analytics & Reporting
 
 ---
 
 ## 🛠️ Technology Ecosystem
 
-**☁️ Salesforce**
- 
+**☁️ Salesforce Technology Ecosystem**
+
 ![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)
-![Apex](https://img.shields.io/badge/Apex-1798C1?style=for-the-badge&logo=salesforce&logoColor=white)
-![Lightning](https://img.shields.io/badge/Lightning-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)
+![Sales Cloud](https://img.shields.io/badge/Sales_Cloud-1798C1?style=for-the-badge)
+![Service Cloud](https://img.shields.io/badge/Service_Cloud-0176D3?style=for-the-badge)
+![Marketing Cloud](https://img.shields.io/badge/Marketing_Cloud-00A1E0?style=for-the-badge)
+![Agentforce](https://img.shields.io/badge/Agentforce-5B3CC4?style=for-the-badge)
+![Data Cloud](https://img.shields.io/badge/Data_Cloud-1687C9?style=for-the-badge)
 ![MuleSoft](https://img.shields.io/badge/MuleSoft-00A1E0?style=for-the-badge)
+![Salesforce CPQ](https://img.shields.io/badge/Salesforce_CPQ-1798C1?style=for-the-badge)
+![Apex](https://img.shields.io/badge/Apex-1798C1?style=for-the-badge&logo=salesforce&logoColor=white)
+![Lightning Web Components](https://img.shields.io/badge/Lightning_Web_Components-00A1E0?style=for-the-badge)
+![Salesforce Flow](https://img.shields.io/badge/Salesforce_Flow-0176D3?style=for-the-badge)
 
 **🤖 AI & Intelligent Automation**
 
@@ -60,7 +90,19 @@ My approach combines enterprise CRM expertise with emerging AI technologies to b
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ---
+## 🚀 Inside the Salesforce AI Ecosystem
 
+**Building the next generation of intelligent enterprise solutions.**
+
+| Technology | Focus Areas |
+|---|---|
+| ⚡ Agentforce | AI Agents, Agent Actions, Topics & Orchestration |
+| ☁️ Salesforce Marketing Cloud | Journey Builder, Email Studio, Automation & Personalization |
+| 🧠 Einstein AI | Predictive Intelligence & AI-powered CRM |
+| 🔗 Data Cloud | Data Unification & Intelligent Customer Experiences |
+| 🤖 Generative AI | OpenAI, Claude, RAG & LLM Integrations |
+
+---
 ## 🏗️ Solutions I Build
 
 - **Enterprise CRM Architecture:** Scalable Salesforce ecosystems, custom development, and business process design.
@@ -106,6 +148,8 @@ Building connected technology ecosystems through:
 - Salesforce Certified Marketing Cloud Engagement Specialist
 - Salesforce Certified Agentforce Specialist
 - Salesforce Certified Slack Administrator
+- HubSpot Revenue Operations Certification
+- HubSpot CMS for Developers Certification
 
 ---
 
